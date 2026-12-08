@@ -38,6 +38,7 @@ We put this list together at Pollume while building products for startups across
 
 ## Marketing and Growth
 
+- [FairValid](https://fairvalid.com) - Verify email addresses and find verified B2B contacts before outreach. Includes 300 shared free credits per month; account required, with optional paid top-ups.
 - [Loops](https://loops.so) - Email platform built for SaaS products. The workflow builder is more intuitive than most alternatives and it integrates cleanly with modern stacks.
 - [Beehiiv](https://beehiiv.com) - Newsletter platform with solid built-in growth tools. Worth considering if content is a real part of your distribution strategy.
 - [Plausible](https://plausible.io) - Privacy-friendly analytics that you can self-host. Much lighter than GA4 and the dashboard shows you what you actually need.
