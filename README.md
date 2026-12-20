@@ -17,6 +17,7 @@ We put this list together at Pollume while building products for startups across
 - [Cursor](https://cursor.sh) - A code editor with AI baked in at a deep level, not just autocomplete. Solo founders especially tend to get a lot of mileage out of it.
 - [Perplexity](https://perplexity.ai) - AI search that cites its sources so you can actually verify what it tells you. Good for competitive research and quick fact-finding.
 - [Whisper](https://github.com/openai/whisper) - Open-source speech recognition from OpenAI. Works well for transcribing user interviews and internal calls without sending everything to a third-party service.
+- [ReMynd](https://remyndai.com/) - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
 - [Descript](https://descript.com) - You edit video and audio by editing the transcript like a document. Once you try it the old way feels very slow.
 - [ElevenLabs](https://elevenlabs.io) - AI voice generation that actually sounds natural. Useful for demos and explainer videos before you're ready to invest in production.
 - [Bolt](https://bolt.new) - Generates full-stack web apps from a prompt. Worth trying when you need to validate an idea quickly without writing boilerplate.
